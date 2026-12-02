@@ -1,6 +1,4 @@
-1.Durat modülünde hassas skiller cp lf hariç tüm skiller duratlama hassasiyeti artırıldı ve bir kere basacaktır.
-2.ALt-tab yada simge durumuna getirilirken panellerin kaybolması düzeltildi.
-3.Oyuncu yada normal mouselerin ileri geri yan tuşlarınıda artık atayabilirsiniz.
+1.AYARLARI YÜKLE butonu kaldırıldı, başka profillerin üzerine yanlışlıkla kaydetmeyi engelleme adına artık seçtiğiniz profil ayarları direk yüklenecektir.
 
 
 
