@@ -1,4 +1,9 @@
-1.AYARLARI YÜKLE butonu kaldırıldı, başka profillerin üzerine yanlışlıkla kaydetmeyi engelleme adına artık seçtiğiniz profil ayarları direk yüklenecektir.
+1.Mouse sağ tuş durat atmama sorunu giderildi.
+2.Çift skille durat atıldığında mouse ilk konuma geri gelme sorunu düzeltildi.
+3.AI modda eskrima - basic skill kadar olan skillerin ms değerleri eskrima üzerinden tek seferde güncellenecektir.
+4.800 def ve 400 def çakışmaları düzeltildi.
+5.Frenzy ve Outrage çakışmalarıda düzeltildi.
+6.Driver butonu UPDATE butonunun yanına taşındı.
 
 
 
