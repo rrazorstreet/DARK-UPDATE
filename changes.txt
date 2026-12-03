@@ -1,9 +1,6 @@
-1.Mouse sağ tuş durat atmama sorunu giderildi.
-2.Çift skille durat atıldığında mouse ilk konuma geri gelme sorunu düzeltildi.
-3.AI modda eskrima - basic skill kadar olan skillerin ms değerleri eskrima üzerinden tek seferde güncellenecektir.
-4.800 def ve 400 def çakışmaları düzeltildi.
-5.Frenzy ve Outrage çakışmalarıda düzeltildi.
-6.Driver butonu UPDATE butonunun yanına taşındı.
+1.İlk Knife CC Vampiric yada M20 basıldığında COMBO FATAL YADA 9LU tetiklendiğinde geç algılama sorunu düzeltildi.
+2.FATAL bölümünde 80 75 vuruşlarında sorun yaşayanlar ESKRİME MS değerlerini servera göre ortalama 400 ms üstünde kullanınız.
+3.Arayüz hizalamaları yapıldı.
 
 
 
