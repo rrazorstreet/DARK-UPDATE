@@ -1,7 +1,4 @@
-1.İlk Knife CC Vampiric yada M20 basıldığında COMBO FATAL YADA 9LU tetiklendiğinde geç algılama sorunu düzeltildi.
-2.FATAL bölümünde 80 75 vuruşlarında sorun yaşayanlar ESKRİME MS değerlerini servera göre ortalama 400 ms üstünde kullanınız.
-3.Arayüz hizalamaları yapıldı.
-
+1.Yeni arayüz ve optimize ayarları yapıldı.
 
 
 
