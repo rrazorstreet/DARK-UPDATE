@@ -1,7 +1,7 @@
-1.OKÇU COMBO moduna 72spam eklenmiştir istediğiniz tuşa atayabilirsiniz basılı tuttuğunuzda 72 spamlar.
-2.FATAL modu bir kere çalışmak üzerine düzenlendi ve mana çekme eklendi skilleri vurduktan sorna COMBO moda devam eder.
-3.COMBO ve 9'LU mod çalışırken 72 açık yada kapalı değilken mana çekmeme sorunu düzeltildi.
-4.72 AÇ kutusu seçili olmasa bile çalışma sorunu düzeltildi 72 aç kutusu tikli değilse 72spam ve combolar arasında 72 çalışmaz.
+1.AI MOD'a asas kurian skillerini ekran çözünürlüğünüze tek seferde alacak buton eklendi.
+2.AI MOD'da hangi istediğiniz skillin resmini detaylı seçmek istiyorsanız resim al seçip ,skill bardaki skille bir kere sol tık yaptığınızda detaylı şekilde seçeceksiniz.
+3.AI MOD asas skilleri optimize daha akıcı hale getirildi.
+4.RESET butonu sorunu düzeltildi
 
 
 
