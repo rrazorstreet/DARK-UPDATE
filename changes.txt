@@ -1,7 +1,6 @@
-1.AI MOD'a asas kurian skillerini ekran çözünürlüğünüze tek seferde alacak buton eklendi.
-2.AI MOD'da hangi istediğiniz skillin resmini detaylı seçmek istiyorsanız resim al seçip ,skill bardaki skille bir kere sol tık yaptığınızda detaylı şekilde seçeceksiniz.
-3.AI MOD asas skilleri optimize daha akıcı hale getirildi.
-4.RESET butonu sorunu düzeltildi
+1.9LU OK için kendi ms kontrolcüsü eklendi oynadığınız servera göre değerini belirleyiniz.
+2.9LU OK modu çalışırken 72spam çalışmama sorunu giderildi.
+3.FATAL modu optimize edildi eskrima ms değerini oynadığınız servera göre değerini belirleyiniz.
 
 
 
